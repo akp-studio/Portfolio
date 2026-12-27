@@ -2,7 +2,7 @@
 
 Building ideas into reality. I'm a student and creator exploring code, video editing and startups.
 
-**Live site:** https://akp-studio.github.io/portfolio/
+**Live site:** https://akp-studio.github.io/Portfolio/
 
 ## Features
 - Hero zoom when the page opens
